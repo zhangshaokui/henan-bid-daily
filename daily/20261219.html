@@ -1,0 +1,1332 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="format-detection" content="telephone=no">
+<meta name="description" content="河南省 风电工程、光伏工程、消防维保、消防工程、电力工程、郑州大学第一附属医院 招标信息日报 · 2026-12-19">
+<meta property="og:title" content="河南招标日报 · 2026-12-19">
+<meta property="og:description" content="共 30 条，点击标题直达原公告">
+<meta name="theme-color" content="#1f5c9e">
+<title>河南招标日报 · 2026-12-19</title>
+<style>
+:root {
+  --bg:#fbfbfc; --ink:#171a1f; --ink-2:#4d545f; --ink-3:#8b929d;
+  --line:#e8eaee; --line-2:#f0f2f5; --card:#fff;
+  --accent:#1f5c9e; --accent-soft:#eef4fb;
+  --urgent:#c0392b; --soon:#b26a00;
+  --sn:#0f6d4f; --sn-soft:#eaf5f0;
+  --radius:10px;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg:#14161a; --ink:#e9ebef; --ink-2:#a7aeba; --ink-3:#6f7784;
+    --line:#23262c; --line-2:#1c1f24; --card:#171a1f;
+    --accent:#7aa9e8; --accent-soft:#18222f;
+    --urgent:#ef8074; --soon:#dda44e;
+    --sn:#4fbf95; --sn-soft:#132a22;
+  }
+}
+* { box-sizing:border-box; }
+html,body { max-width:100%; overflow-x:hidden; }
+body { margin:0; background:var(--bg); color:var(--ink);
+  font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Noto Sans SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  -webkit-font-smoothing:antialiased; font-size:16px; line-height:1.65;
+  text-rendering:optimizeLegibility; }
+a { color:var(--accent); }
+.wrap { max-width:720px; margin:0 auto; padding:0 26px 88px; }
+
+/* ── 页眉 ── */
+.masthead { padding:44px 0 0; }
+.brandline { display:flex; align-items:baseline; gap:12px; margin-bottom:26px; }
+.brand { font-size:13px; font-weight:600; letter-spacing:.14em;
+  color:var(--ink-3); text-transform:uppercase; }
+.brandline .d { font-size:13px; color:var(--ink-3); font-variant-numeric:tabular-nums; }
+.brandline .c { margin-left:auto; font-size:13px; color:var(--ink-3); }
+
+h1 { font-size:31px; line-height:1.3; margin:0 0 18px; font-weight:680;
+  letter-spacing:-.4px; color:var(--ink); }
+h1 .red { color:var(--urgent); font-weight:700; }
+.intro { color:var(--ink-2); font-size:16px; line-height:1.85; margin:0 0 6px; max-width:34em; }
+.intro .red { color:var(--urgent); font-weight:640; }
+.intro .note { color:var(--ink-3); font-size:14.5px; }
+
+/* ── 指标：单行文字，不用方格 ── */
+.stats { display:flex; flex-wrap:wrap; gap:6px 22px; margin:26px 0 0;
+  padding:16px 0 0; border-top:1px solid var(--line); }
+.stat { font-size:14px; color:var(--ink-3); }
+.stat b { color:var(--ink); font-weight:640; font-variant-numeric:tabular-nums;
+  letter-spacing:-.2px; }
+.stat.h b { color:var(--urgent); }
+.stat.s b { color:var(--soon); }
+
+/* ── 往期日报链接行 ── */
+.histline { margin:14px 0 0; font-size:13.5px; color:var(--ink-3); }
+.histline a { color:var(--accent); text-decoration:none;
+  font-variant-numeric:tabular-nums; }
+.histline a:hover { text-decoration:underline; }
+
+/* ── 筛选 ── */
+.filters { display:flex; gap:8px; overflow-x:auto; padding:30px 0 6px;
+  -webkit-overflow-scrolling:touch; scrollbar-width:none;
+  border-bottom:1px solid var(--line); }
+.filters::-webkit-scrollbar { display:none; }
+.chip { flex:0 0 auto; border:1px solid transparent; background:transparent;
+  color:var(--ink-2); border-radius:999px; padding:7px 14px; font-size:14px;
+  font-family:inherit; cursor:pointer; transition:background .18s,color .18s; }
+.chip i { font-style:normal; color:var(--ink-3); margin-left:2px;
+  font-variant-numeric:tabular-nums; }
+.chip:hover { background:var(--line-2); }
+.chip.on { background:var(--accent); color:#fff; }
+.chip.on i { color:rgba(255,255,255,.72); }
+.chip.warn { color:var(--urgent); }
+.chip.warn.on { background:var(--urgent); color:#fff; }
+@media (prefers-reduced-motion: reduce) { .chip { transition:none; } }
+
+/* ── 板块标题 ── */
+.sec { margin:34px 0 0; padding-bottom:10px; font-size:16px; font-weight:700;
+  color:var(--ink); display:flex; align-items:baseline; gap:9px;
+  border-bottom:2px solid var(--line); }
+.sec .sec-n { font-size:12.5px; font-weight:400; color:var(--ink-3);
+  font-variant-numeric:tabular-nums; }
+.sec.sn { border-bottom-color:color-mix(in srgb,var(--sn) 32%,transparent); }
+.sec.sn .sec-h { color:var(--sn); }
+
+/* ── 六张网（国家战略专项）─────────────────────────────────────── */
+.chip.sn { color:var(--sn); }
+.chip.sn.on { background:var(--sn); color:#fff; }
+.chip.sn.on i { color:rgba(255,255,255,.75); }
+.track.sn { color:var(--sn); background:var(--sn-soft); }
+.track.sn:hover { background:var(--sn); color:#fff; }
+h1 .sn-h { color:var(--sn); font-weight:600; }
+.stat.sn b { color:var(--sn); }
+
+/* ── 列表：卡片流（2026-11-11 版式）────────────────────────────── */
+.list { list-style:none; margin:26px 0 0; padding:0;
+  display:flex; flex-direction:column; gap:10px; }
+.card { background:var(--card); border:1px solid var(--line);
+  border-radius:var(--radius); overflow:hidden;
+  transition:border-color .18s, box-shadow .18s; }
+.card:hover { border-color:var(--ink-3); }
+.card.u-hot { border-left:3px solid var(--urgent); }
+.card.u-warm { border-left:3px solid var(--soon); }
+.card.u-past { opacity:.55; }
+.card summary { display:block; padding:13px 16px 12px; cursor:pointer;
+  list-style:none; user-select:none; }
+.card summary::-webkit-details-marker { display:none; }
+
+/* ── 交互引导条（首次可见，点了"知道了"后 localStorage 记住不再出现）── */
+.guide { display:flex; align-items:center; gap:10px; margin:24px 0 0;
+  padding:11px 14px; background:var(--accent-soft); border-radius:var(--radius);
+  font-size:13.5px; color:var(--ink-2); line-height:1.75; }
+.guide b { color:var(--ink); font-weight:600; }
+.guide .g-close { margin-left:auto; flex:0 0 auto; border:1px solid var(--line);
+  background:var(--card); color:var(--ink-3); border-radius:999px;
+  padding:3px 12px; font-size:12.5px; font-family:inherit; cursor:pointer;
+  white-space:nowrap; }
+.guide .g-close:hover { color:var(--ink); }
+.c-head { display:flex; align-items:center; gap:8px; margin-bottom:7px;
+  min-width:0; }
+.c-head .idx { flex:0 0 auto; color:var(--ink-3); font-size:12.5px;
+  font-variant-numeric:tabular-nums; }
+.track { flex:0 0 auto; border:0; font-family:inherit; cursor:pointer;
+  color:var(--accent); font-weight:600; font-size:12.5px;
+  background:var(--accent-soft); padding:1px 9px; border-radius:999px;
+  white-space:nowrap; transition:background .16s, color .16s; }
+.track:hover { background:var(--accent); color:#fff; }
+.chev { margin-left:auto; flex:0 0 auto; color:var(--ink-3); font-size:11px;
+  transition:transform .18s; }
+details[open] .chev { transform:rotate(90deg); }
+.card .ttl { display:block; color:var(--ink); font-weight:600;
+  font-size:16.5px; line-height:1.55; text-decoration:none;
+  overflow-wrap:anywhere; transition:color .16s; }
+.card .ttl:hover { color:var(--accent); }
+.c-meta { display:flex; flex-wrap:wrap; align-items:baseline;
+  gap:4px 9px; margin-top:8px; font-size:13.5px; color:var(--ink-2);
+  font-variant-numeric:tabular-nums; }
+.c-meta .amt { font-weight:600; color:var(--ink); }
+.c-meta .amt.none { color:var(--ink-3); font-weight:400; }
+.u-hot .c-meta .due { color:var(--urgent); font-weight:600; }
+.c-buyer { margin-top:5px; font-size:13px; color:var(--ink-3); }
+.urg { flex:0 0 auto; font-size:11.5px; font-weight:600; padding:1px 8px;
+  border-radius:999px; white-space:nowrap; color:var(--ink-3);
+  background:var(--line-2); }
+.u-hot .urg { color:var(--urgent);
+  background:color-mix(in srgb,var(--urgent) 11%,transparent); }
+.u-warm .urg { color:var(--soon);
+  background:color-mix(in srgb,var(--soon) 12%,transparent); }
+.bare-tag { flex:0 0 auto; font-size:11px; color:var(--ink-3);
+  background:var(--line-2); padding:1px 6px; border-radius:4px;
+  white-space:nowrap; }
+.focus-tag { flex:0 0 auto; font-size:11px; color:var(--urgent);
+  background:color-mix(in srgb,var(--urgent) 11%,transparent);
+  padding:1px 7px; border-radius:4px; font-weight:600; white-space:nowrap; }
+.chip.unit { color:var(--urgent); }
+.chip.unit.on { background:var(--urgent); color:#fff; }
+.chip.unit.on i { color:rgba(255,255,255,.75); }
+.sep { color:var(--line); }
+
+.card .dl { margin:2px 16px 12px; padding-top:10px;
+  border-top:1px dashed var(--line);
+  display:grid; grid-template-columns:auto 1fr; gap:7px 16px;
+  font-size:13.5px; }
+.card .dl dt { color:var(--ink-3); white-space:nowrap; }
+.card .dl dd { margin:0; color:var(--ink-2); overflow-wrap:anywhere; }
+.card .src { display:inline-block; margin:0 16px 12px; font-size:13.5px;
+  color:var(--accent); text-decoration:none; }
+
+.foot { margin-top:52px; padding-top:22px; border-top:1px solid var(--line);
+  color:var(--ink-3); font-size:13px; line-height:1.9; }
+.hide { display:none !important; }
+@media (max-width:560px) {
+  .wrap { padding:0 14px 64px; }
+  .masthead { padding:34px 0 0; }
+  h1 { font-size:26px; }
+  .stats { gap:5px 18px; }
+  .card summary { padding:12px 13px 11px; }
+  .card .ttl { font-size:15.5px; }
+  .card .dl { margin:2px 13px 11px; }
+  .card .src { margin:0 13px 11px; }
+}
+@media print {
+  .filters { display:none; }
+  .card { break-inside:avoid; border:1px solid #ddd; }
+  .card .dl, .card .src { display:none; }
+  .ttl { color:#000; }
+}
+</style></head>
+<body>
+<div class="wrap">
+  <div class="masthead">
+    <div class="brandline">
+      <span class="brand">每日推送</span>
+      <span class="d">2026-12-19 星期六</span>
+      <span class="c">30 条</span>
+    </div>
+    <h1>您好，今日新增招标信息 <span class="red">30</span> 条 <span class="sn-h">· 六张网 13</span></h1>
+    <div class="intro">12月19日新增监测到风电工程、光伏工程、消防维保、消防工程、电力工程、郑州大学第一附属医院类招标信息 <b class="red">30</b> 条。<br><span class="note">本页仅含<b>今日新增</b>；<a href="https://zzz-dingtalk-app-public.oss-cn-hangzhou.aliyuncs.com/henan-bid-daily/">全部在架</a>项目见首页。</span><br><span class="note">另新增国家<b>“六张网”</b>战略专项项目 <b class="red">13</b> 条（均为河南项目），见页面下方「六张网」板块。</span></div>
+    
+  </div>
+
+  <div class="stats">
+    <div class="stat">覆盖 <b>6</b> 个赛道</div>
+    <div class="stat">仍可投标 <b>30</b> 条</div>
+    <div class="stat h">最近 <b>23天</b> 截止</div>
+    <div class="stat s">已披露预算 <b>1</b> 条</div>
+    <div class="stat sn">六张网 <b>13</b> 条（均为河南项目）</div>
+  </div>
+
+  <div class="histline">往期日报：<a href="20261218.html">12-18</a> · <a href="20261217.html">12-17</a> · <a href="20261216.html">12-16</a> · <a href="20261215.html">12-15</a> · <a href="20261214.html">12-14</a></div>
+
+  <div class="filters" role="tablist">
+    <button class="chip on" data-f="all">全部 <i>43</i></button><button class="chip" data-f="风电工程">风电工程 <i>1</i></button><button class="chip" data-f="光伏工程">光伏工程 <i>4</i></button><button class="chip" data-f="消防维保">消防维保 <i>1</i></button><button class="chip" data-f="消防工程">消防工程 <i>17</i></button><button class="chip" data-f="电力工程">电力工程 <i>2</i></button><button class="chip unit" data-f="郑州大学第一附属医院">郑州大学第一附属医院 <i>5</i></button><button class="chip sn" data-f="sn">🏗 六张网 <i>13</i></button><button class="chip sn" data-f="sn:城市地下管网">城市地下管网 <i>5</i></button><button class="chip sn" data-f="sn:水网">水网 <i>3</i></button><button class="chip sn" data-f="sn:新型电网">新型电网 <i>1</i></button><button class="chip sn" data-f="sn:物流网">物流网 <i>4</i></button>
+  </div>
+
+  <div class="guide" id="guide">
+    <span>👆 点<b>标题</b> → 打开原公告 ｜ 点<b>赛道徽章</b> → 只看该赛道 ｜ 点<b>卡片其他位置</b> → 展开完整详情</span>
+    <button class="g-close" id="guide-close">知道了</button>
+  </div>
+
+  <section id="sec-main">
+    <h2 class="sec"><span class="sec-h">📌 招标信息</span>
+      <span class="sec-n">30 条（风电工程、光伏工程、消防维保、消防工程、电力工程、郑州大学第一附属医院）</span></h2>
+    <ul class="list" id="list">
+          <li class="card u-calm" data-track="郑州大学第一附属医院" data-unit="1">
+      <details>
+        <summary>
+          <div class="c-head">
+            <span class="idx">1</span>
+            <button class="track" data-trackbtn="郑州大学第一附属医院"
+                    title="点徽章：只看该赛道">郑州大学第一附属医院</button>
+            <span class="focus-tag">★ 郑大一附院</span>
+            <span class="chev">▸</span>
+          </div>
+          <a class="ttl" href="http://www.ccgp.gov.cn/cggg/dfgg/gkzb/202612/t20261218_27906134.htm" target="_blank" rel="noopener">郑州大学第一附属医院二氧化碳手术激光系统等采购项目-公开招标公告</a>
+          <div class="c-meta">
+            <span class="amt">1000万元</span>
+            <span class="sep">·</span>
+            <span class="due">截止 2027-01-11</span>
+            <span class="sep">·</span>
+            <span class="area">河南省/郑州市</span>
+          </div>
+          <div class="c-buyer">郑州大学第一附属医院</div>
+        </summary>
+        <dl class="dl"><dt>公告日</dt><dd>2026-12-18</dd><dt>投标截止</dt><dd>2027-01-11</dd><dt>预算金额</dt><dd>1000万元</dd><dt>采购单位</dt><dd>郑州大学第一附属医院</dd><dt>地区</dt><dd>河南省/郑州市</dd><dt>公告类型</dt><dd>郑州大学第一附属医院 · 招标公告</dd><dt>服务期限</dt><dd>自合同生效至保修期结束</dd><dt>资格要求</dt><dd>未披露</dd><dt>代理机构</dt><dd>河南省伟信招标管理咨询有限公司 公开</dd><dt>来源</dt><dd>中国政府采购网</dd></dl>
+        <a class="src" href="http://www.ccgp.gov.cn/cggg/dfgg/gkzb/202612/t20261218_27906134.htm" target="_blank" rel="noopener">查看原公告 →</a>
+      </details>
+    </li>    <li class="card u-none" data-track="消防工程" data-unit="0">
+      <details>
+        <summary>
+          <div class="c-head">
+            <span class="idx">2</span>
+            <button class="track" data-trackbtn="消防工程"
+                    title="点徽章：只看该赛道">消防工程</button>
+            
+            <span class="chev">▸</span>
+          </div>
+          <a class="ttl" href="https://www.qianlima.com/bid-658951700.html" target="_blank" rel="noopener">郑州高铁基础设施段2027年度段管内变配电所、分区所、AT所、开闭所、电抗器室、远动控制室的消防设施维保项目招标公告采购公告</a>
+          <div class="c-meta">
+            <span class="amt none">未披露</span>
+            <span class="sep">·</span>
+            <span class="due">截止 未披露</span>
+            <span class="sep">·</span>
+            <span class="area">河南省/郑州市</span>
+          </div>
+          
+        </summary>
+        <dl class="dl"><dt>公告日</dt><dd>2026-12-18</dd><dt>投标截止</dt><dd>未披露</dd><dt>预算金额</dt><dd>未披露</dd><dt>采购单位</dt><dd>未披露</dd><dt>地区</dt><dd>河南省/郑州市</dd><dt>公告类型</dt><dd>消防工程 · 招标公告</dd><dt>服务期限</dt><dd>未披露</dd><dt>资格要求</dt><dd>未披露</dd><dt>代理机构</dt><dd>未披露</dd><dt>来源</dt><dd>千里马招标网·河南招标网</dd></dl>
+        <a class="src" href="https://www.qianlima.com/bid-658951700.html" target="_blank" rel="noopener">查看原公告 →</a>
+      </details>
+    </li>    <li class="card u-none" data-track="消防工程" data-unit="0">
+      <details>
+        <summary>
+          <div class="c-head">
+            <span class="idx">3</span>
+            <button class="track" data-trackbtn="消防工程"
+                    title="点徽章：只看该赛道">消防工程</button>
+            
+            <span class="chev">▸</span>
+          </div>
+          <a class="ttl" href="https://www.qianlima.com/bid-658951656.html" target="_blank" rel="noopener">郑州高铁基础设施段2027年度段管内车站四电用房（信号机械室）、中继站、线路所、RBC消防设施年度检测项目招标公告采购公告</a>
+          <div class="c-meta">
+            <span class="amt none">未披露</span>
+            <span class="sep">·</span>
+            <span class="due">截止 未披露</span>
+            <span class="sep">·</span>
+            <span class="area">河南省/郑州市</span>
+          </div>
+          
+        </summary>
+        <dl class="dl"><dt>公告日</dt><dd>2026-12-18</dd><dt>投标截止</dt><dd>未披露</dd><dt>预算金额</dt><dd>未披露</dd><dt>采购单位</dt><dd>未披露</dd><dt>地区</dt><dd>河南省/郑州市</dd><dt>公告类型</dt><dd>消防工程 · 招标公告</dd><dt>服务期限</dt><dd>未披露</dd><dt>资格要求</dt><dd>未披露</dd><dt>代理机构</dt><dd>未披露</dd><dt>来源</dt><dd>千里马招标网·河南招标网</dd></dl>
+        <a class="src" href="https://www.qianlima.com/bid-658951656.html" target="_blank" rel="noopener">查看原公告 →</a>
+      </details>
+    </li>    <li class="card u-none" data-track="消防工程" data-unit="0">
+      <details>
+        <summary>
+          <div class="c-head">
+            <span class="idx">4</span>
+            <button class="track" data-trackbtn="消防工程"
+                    title="点徽章：只看该赛道">消防工程</button>
+            
+            <span class="chev">▸</span>
+          </div>
+          <a class="ttl" href="https://www.qianlima.com/bid-658950074.html" target="_blank" rel="noopener">郑州高铁基础设施段2027年度段管内车站四电用房（信号机械室）、中继站、线路所、RBC消防设施维保项目招标公告采购公告</a>
+          <div class="c-meta">
+            <span class="amt none">未披露</span>
+            <span class="sep">·</span>
+            <span class="due">截止 未披露</span>
+            <span class="sep">·</span>
+            <span class="area">河南省/郑州市</span>
+          </div>
+          
+        </summary>
+        <dl class="dl"><dt>公告日</dt><dd>2026-12-18</dd><dt>投标截止</dt><dd>未披露</dd><dt>预算金额</dt><dd>未披露</dd><dt>采购单位</dt><dd>未披露</dd><dt>地区</dt><dd>河南省/郑州市</dd><dt>公告类型</dt><dd>消防工程 · 招标公告</dd><dt>服务期限</dt><dd>未披露</dd><dt>资格要求</dt><dd>未披露</dd><dt>代理机构</dt><dd>未披露</dd><dt>来源</dt><dd>千里马招标网·河南招标网</dd></dl>
+        <a class="src" href="https://www.qianlima.com/bid-658950074.html" target="_blank" rel="noopener">查看原公告 →</a>
+      </details>
+    </li>    <li class="card u-none" data-track="消防工程" data-unit="0">
+      <details>
+        <summary>
+          <div class="c-head">
+            <span class="idx">5</span>
+            <button class="track" data-trackbtn="消防工程"
+                    title="点徽章：只看该赛道">消防工程</button>
+            
+            <span class="chev">▸</span>
+          </div>
+          <a class="ttl" href="https://www.qianlima.com/bid-658947885.html" target="_blank" rel="noopener">郑州高铁基础设施段2027年度段管内各综合维修工区消防设施维保项目招标公告采购公告</a>
+          <div class="c-meta">
+            <span class="amt none">未披露</span>
+            <span class="sep">·</span>
+            <span class="due">截止 未披露</span>
+            <span class="sep">·</span>
+            <span class="area">河南省/郑州市</span>
+          </div>
+          
+        </summary>
+        <dl class="dl"><dt>公告日</dt><dd>2026-12-18</dd><dt>投标截止</dt><dd>未披露</dd><dt>预算金额</dt><dd>未披露</dd><dt>采购单位</dt><dd>未披露</dd><dt>地区</dt><dd>河南省/郑州市</dd><dt>公告类型</dt><dd>消防工程 · 招标公告</dd><dt>服务期限</dt><dd>未披露</dd><dt>资格要求</dt><dd>未披露</dd><dt>代理机构</dt><dd>未披露</dd><dt>来源</dt><dd>千里马招标网·河南招标网</dd></dl>
+        <a class="src" href="https://www.qianlima.com/bid-658947885.html" target="_blank" rel="noopener">查看原公告 →</a>
+      </details>
+    </li>    <li class="card u-none" data-track="消防工程" data-unit="0">
+      <details>
+        <summary>
+          <div class="c-head">
+            <span class="idx">6</span>
+            <button class="track" data-trackbtn="消防工程"
+                    title="点徽章：只看该赛道">消防工程</button>
+            
+            <span class="chev">▸</span>
+          </div>
+          <a class="ttl" href="https://www.qianlima.com/bid-658947883.html" target="_blank" rel="noopener">郑州高铁基础设施段2027年度段管内各综合维修工区消防设施检测项目招标公告采购公告</a>
+          <div class="c-meta">
+            <span class="amt none">未披露</span>
+            <span class="sep">·</span>
+            <span class="due">截止 未披露</span>
+            <span class="sep">·</span>
+            <span class="area">河南省/郑州市</span>
+          </div>
+          
+        </summary>
+        <dl class="dl"><dt>公告日</dt><dd>2026-12-18</dd><dt>投标截止</dt><dd>未披露</dd><dt>预算金额</dt><dd>未披露</dd><dt>采购单位</dt><dd>未披露</dd><dt>地区</dt><dd>河南省/郑州市</dd><dt>公告类型</dt><dd>消防工程 · 招标公告</dd><dt>服务期限</dt><dd>未披露</dd><dt>资格要求</dt><dd>未披露</dd><dt>代理机构</dt><dd>未披露</dd><dt>来源</dt><dd>千里马招标网·河南招标网</dd></dl>
+        <a class="src" href="https://www.qianlima.com/bid-658947883.html" target="_blank" rel="noopener">查看原公告 →</a>
+      </details>
+    </li>    <li class="card u-none" data-track="消防工程" data-unit="0">
+      <details>
+        <summary>
+          <div class="c-head">
+            <span class="idx">7</span>
+            <button class="track" data-trackbtn="消防工程"
+                    title="点徽章：只看该赛道">消防工程</button>
+            
+            <span class="chev">▸</span>
+          </div>
+          <a class="ttl" href="https://www.qianlima.com/bid-658947879.html" target="_blank" rel="noopener">郑州高铁基础设施段2027年度段管内七峰山隧道、郑机城际隧道、机南城际隧道消防设施维保项目招标公告采购公告</a>
+          <div class="c-meta">
+            <span class="amt none">未披露</span>
+            <span class="sep">·</span>
+            <span class="due">截止 未披露</span>
+            <span class="sep">·</span>
+            <span class="area">河南省/郑州市</span>
+          </div>
+          
+        </summary>
+        <dl class="dl"><dt>公告日</dt><dd>2026-12-18</dd><dt>投标截止</dt><dd>未披露</dd><dt>预算金额</dt><dd>未披露</dd><dt>采购单位</dt><dd>未披露</dd><dt>地区</dt><dd>河南省/郑州市</dd><dt>公告类型</dt><dd>消防工程 · 招标公告</dd><dt>服务期限</dt><dd>未披露</dd><dt>资格要求</dt><dd>未披露</dd><dt>代理机构</dt><dd>未披露</dd><dt>来源</dt><dd>千里马招标网·河南招标网</dd></dl>
+        <a class="src" href="https://www.qianlima.com/bid-658947879.html" target="_blank" rel="noopener">查看原公告 →</a>
+      </details>
+    </li>    <li class="card u-none" data-track="消防工程" data-unit="0">
+      <details>
+        <summary>
+          <div class="c-head">
+            <span class="idx">8</span>
+            <button class="track" data-trackbtn="消防工程"
+                    title="点徽章：只看该赛道">消防工程</button>
+            
+            <span class="chev">▸</span>
+          </div>
+          <a class="ttl" href="https://www.biao800.cn/detail/20261218-233482171.html" target="_blank" rel="noopener">郑州高铁基础设施段2027年度段管内七峰山隧道、郑机城际隧道、机南城际隧道消防设施年度检测项目招标公告采购公告</a>
+          <div class="c-meta">
+            <span class="amt none">未披露</span>
+            <span class="sep">·</span>
+            <span class="due">截止 未披露</span>
+            <span class="sep">·</span>
+            <span class="area">河南省/郑州市</span>
+          </div>
+          
+        </summary>
+        <dl class="dl"><dt>公告日</dt><dd>2026-12-18</dd><dt>投标截止</dt><dd>未披露</dd><dt>预算金额</dt><dd>未披露</dd><dt>采购单位</dt><dd>未披露</dd><dt>地区</dt><dd>河南省/郑州市</dd><dt>公告类型</dt><dd>消防工程 · 招标公告</dd><dt>服务期限</dt><dd>未披露</dd><dt>资格要求</dt><dd>未披露</dd><dt>代理机构</dt><dd>未披露</dd><dt>来源</dt><dd>标800信息网</dd></dl>
+        <a class="src" href="https://www.biao800.cn/detail/20261218-233482171.html" target="_blank" rel="noopener">查看原公告 →</a>
+      </details>
+    </li>    <li class="card u-none" data-track="消防工程" data-unit="0">
+      <details>
+        <summary>
+          <div class="c-head">
+            <span class="idx">9</span>
+            <button class="track" data-trackbtn="消防工程"
+                    title="点徽章：只看该赛道">消防工程</button>
+            
+            <span class="chev">▸</span>
+          </div>
+          <a class="ttl" href="https://www.biao800.cn/detail/20261218-233482089.html" target="_blank" rel="noopener">郑州高铁基础设施段2027年度段管内变配电所、分区所、AT所、开闭所、电抗器室、远动控制室的消防设施年度检测项目招标公告采购公告</a>
+          <div class="c-meta">
+            <span class="amt none">未披露</span>
+            <span class="sep">·</span>
+            <span class="due">截止 未披露</span>
+            <span class="sep">·</span>
+            <span class="area">河南省/郑州市</span>
+          </div>
+          
+        </summary>
+        <dl class="dl"><dt>公告日</dt><dd>2026-12-18</dd><dt>投标截止</dt><dd>未披露</dd><dt>预算金额</dt><dd>未披露</dd><dt>采购单位</dt><dd>未披露</dd><dt>地区</dt><dd>河南省/郑州市</dd><dt>公告类型</dt><dd>消防工程 · 招标公告</dd><dt>服务期限</dt><dd>未披露</dd><dt>资格要求</dt><dd>未披露</dd><dt>代理机构</dt><dd>未披露</dd><dt>来源</dt><dd>标800信息网</dd></dl>
+        <a class="src" href="https://www.biao800.cn/detail/20261218-233482089.html" target="_blank" rel="noopener">查看原公告 →</a>
+      </details>
+    </li>    <li class="card u-none" data-track="消防工程" data-unit="0">
+      <details>
+        <summary>
+          <div class="c-head">
+            <span class="idx">10</span>
+            <button class="track" data-trackbtn="消防工程"
+                    title="点徽章：只看该赛道">消防工程</button>
+            
+            <span class="chev">▸</span>
+          </div>
+          <a class="ttl" href="https://www.biao800.cn/detail/20261218-233448757.html" target="_blank" rel="noopener">驻马店市-消防设施维保</a>
+          <div class="c-meta">
+            <span class="amt none">未披露</span>
+            <span class="sep">·</span>
+            <span class="due">截止 未披露</span>
+            <span class="sep">·</span>
+            <span class="area">河南省/驻马店市</span>
+          </div>
+          
+        </summary>
+        <dl class="dl"><dt>公告日</dt><dd>2026-12-18</dd><dt>投标截止</dt><dd>未披露</dd><dt>预算金额</dt><dd>未披露</dd><dt>采购单位</dt><dd>未披露</dd><dt>地区</dt><dd>河南省/驻马店市</dd><dt>公告类型</dt><dd>消防工程 · 招标公告</dd><dt>服务期限</dt><dd>未披露</dd><dt>资格要求</dt><dd>未披露</dd><dt>代理机构</dt><dd>未披露</dd><dt>来源</dt><dd>标800信息网</dd></dl>
+        <a class="src" href="https://www.biao800.cn/detail/20261218-233448757.html" target="_blank" rel="noopener">查看原公告 →</a>
+      </details>
+    </li>    <li class="card u-none" data-track="消防工程" data-unit="0">
+      <details>
+        <summary>
+          <div class="c-head">
+            <span class="idx">11</span>
+            <button class="track" data-trackbtn="消防工程"
+                    title="点徽章：只看该赛道">消防工程</button>
+            
+            <span class="chev">▸</span>
+          </div>
+          <a class="ttl" href="https://www.biao800.cn/detail/20261218-233438184.html" target="_blank" rel="noopener">郑州工业技师学院校舍消防检测评定项目竞争性磋商公告</a>
+          <div class="c-meta">
+            <span class="amt none">未披露</span>
+            <span class="sep">·</span>
+            <span class="due">截止 未披露</span>
+            <span class="sep">·</span>
+            <span class="area">河南省/郑州市</span>
+          </div>
+          
+        </summary>
+        <dl class="dl"><dt>公告日</dt><dd>2026-12-18</dd><dt>投标截止</dt><dd>未披露</dd><dt>预算金额</dt><dd>未披露</dd><dt>采购单位</dt><dd>未披露</dd><dt>地区</dt><dd>河南省/郑州市</dd><dt>公告类型</dt><dd>消防工程 · 招标公告</dd><dt>服务期限</dt><dd>未披露</dd><dt>资格要求</dt><dd>未披露</dd><dt>代理机构</dt><dd>未披露</dd><dt>来源</dt><dd>标800信息网</dd></dl>
+        <a class="src" href="https://www.biao800.cn/detail/20261218-233438184.html" target="_blank" rel="noopener">查看原公告 →</a>
+      </details>
+    </li>    <li class="card u-none" data-track="消防工程" data-unit="0">
+      <details>
+        <summary>
+          <div class="c-head">
+            <span class="idx">12</span>
+            <button class="track" data-trackbtn="消防工程"
+                    title="点徽章：只看该赛道">消防工程</button>
+            
+            <span class="chev">▸</span>
+          </div>
+          <a class="ttl" href="https://www.biao800.cn/detail/20261218-233410769.html" target="_blank" rel="noopener">河南应用技术职业学院开封校区北院1号食堂、综合实验（训）楼消防整改项目-竞争性磋商公告</a>
+          <div class="c-meta">
+            <span class="amt none">未披露</span>
+            <span class="sep">·</span>
+            <span class="due">截止 未披露</span>
+            <span class="sep">·</span>
+            <span class="area">河南省/开封市</span>
+          </div>
+          
+        </summary>
+        <dl class="dl"><dt>公告日</dt><dd>2026-12-18</dd><dt>投标截止</dt><dd>未披露</dd><dt>预算金额</dt><dd>未披露</dd><dt>采购单位</dt><dd>未披露</dd><dt>地区</dt><dd>河南省/开封市</dd><dt>公告类型</dt><dd>消防工程 · 招标公告</dd><dt>服务期限</dt><dd>未披露</dd><dt>资格要求</dt><dd>未披露</dd><dt>代理机构</dt><dd>未披露</dd><dt>来源</dt><dd>标800信息网</dd></dl>
+        <a class="src" href="https://www.biao800.cn/detail/20261218-233410769.html" target="_blank" rel="noopener">查看原公告 →</a>
+      </details>
+    </li>    <li class="card u-none" data-track="消防工程" data-unit="0">
+      <details>
+        <summary>
+          <div class="c-head">
+            <span class="idx">13</span>
+            <button class="track" data-trackbtn="消防工程"
+                    title="点徽章：只看该赛道">消防工程</button>
+            
+            <span class="chev">▸</span>
+          </div>
+          <a class="ttl" href="https://www.biao800.cn/detail/20261218-233408115.html" target="_blank" rel="noopener">河南牧业经济学院2027年龙子湖校区图书馆和智慧牧业实验中心楼消防设施系统维保项目竞争性谈判公告</a>
+          <div class="c-meta">
+            <span class="amt none">未披露</span>
+            <span class="sep">·</span>
+            <span class="due">截止 未披露</span>
+            <span class="sep">·</span>
+            <span class="area">河南省</span>
+          </div>
+          
+        </summary>
+        <dl class="dl"><dt>公告日</dt><dd>2026-12-18</dd><dt>投标截止</dt><dd>未披露</dd><dt>预算金额</dt><dd>未披露</dd><dt>采购单位</dt><dd>未披露</dd><dt>地区</dt><dd>河南省</dd><dt>公告类型</dt><dd>消防工程 · 招标公告</dd><dt>服务期限</dt><dd>未披露</dd><dt>资格要求</dt><dd>未披露</dd><dt>代理机构</dt><dd>未披露</dd><dt>来源</dt><dd>标800信息网</dd></dl>
+        <a class="src" href="https://www.biao800.cn/detail/20261218-233408115.html" target="_blank" rel="noopener">查看原公告 →</a>
+      </details>
+    </li>    <li class="card u-none" data-track="消防工程" data-unit="0">
+      <details>
+        <summary>
+          <div class="c-head">
+            <span class="idx">14</span>
+            <button class="track" data-trackbtn="消防工程"
+                    title="点徽章：只看该赛道">消防工程</button>
+            
+            <span class="chev">▸</span>
+          </div>
+          <a class="ttl" href="https://www.biao800.cn/detail/20261218-233385411.html" target="_blank" rel="noopener">南三环二十二大街东南角地块部分消防改造工程竞争性磋商公告</a>
+          <div class="c-meta">
+            <span class="amt none">未披露</span>
+            <span class="sep">·</span>
+            <span class="due">截止 未披露</span>
+            <span class="sep">·</span>
+            <span class="area">河南省</span>
+          </div>
+          
+        </summary>
+        <dl class="dl"><dt>公告日</dt><dd>2026-12-18</dd><dt>投标截止</dt><dd>未披露</dd><dt>预算金额</dt><dd>未披露</dd><dt>采购单位</dt><dd>未披露</dd><dt>地区</dt><dd>河南省</dd><dt>公告类型</dt><dd>消防工程 · 招标公告</dd><dt>服务期限</dt><dd>未披露</dd><dt>资格要求</dt><dd>未披露</dd><dt>代理机构</dt><dd>未披露</dd><dt>来源</dt><dd>标800信息网</dd></dl>
+        <a class="src" href="https://www.biao800.cn/detail/20261218-233385411.html" target="_blank" rel="noopener">查看原公告 →</a>
+      </details>
+    </li>    <li class="card u-none" data-track="电力工程" data-unit="0">
+      <details>
+        <summary>
+          <div class="c-head">
+            <span class="idx">15</span>
+            <button class="track" data-trackbtn="电力工程"
+                    title="点徽章：只看该赛道">电力工程</button>
+            
+            <span class="chev">▸</span>
+          </div>
+          <a class="ttl" href="https://www.biao800.cn/detail/20261218-233384773.html" target="_blank" rel="noopener">郑州航空港兴港电力有限公司220kV冀州输变电工程验收技术服务项目采购公告</a>
+          <div class="c-meta">
+            <span class="amt none">未披露</span>
+            <span class="sep">·</span>
+            <span class="due">截止 未披露</span>
+            <span class="sep">·</span>
+            <span class="area">河南省/郑州市</span>
+          </div>
+          
+        </summary>
+        <dl class="dl"><dt>公告日</dt><dd>2026-12-18</dd><dt>投标截止</dt><dd>未披露</dd><dt>预算金额</dt><dd>未披露</dd><dt>采购单位</dt><dd>未披露</dd><dt>地区</dt><dd>河南省/郑州市</dd><dt>公告类型</dt><dd>电力工程 · 招标公告</dd><dt>服务期限</dt><dd>未披露</dd><dt>资格要求</dt><dd>未披露</dd><dt>代理机构</dt><dd>未披露</dd><dt>来源</dt><dd>标800信息网</dd></dl>
+        <a class="src" href="https://www.biao800.cn/detail/20261218-233384773.html" target="_blank" rel="noopener">查看原公告 →</a>
+      </details>
+    </li>    <li class="card u-none" data-track="消防工程" data-unit="0">
+      <details>
+        <summary>
+          <div class="c-head">
+            <span class="idx">16</span>
+            <button class="track" data-trackbtn="消防工程"
+                    title="点徽章：只看该赛道">消防工程</button>
+            
+            <span class="chev">▸</span>
+          </div>
+          <a class="ttl" href="https://www.biao800.cn/detail/20261216-232896070.html" target="_blank" rel="noopener">郑州港区A02消防改造工程</a>
+          <div class="c-meta">
+            <span class="amt none">未披露</span>
+            <span class="sep">·</span>
+            <span class="due">截止 未披露</span>
+            <span class="sep">·</span>
+            <span class="area">河南省/郑州市</span>
+          </div>
+          
+        </summary>
+        <dl class="dl"><dt>公告日</dt><dd>2026-12-16</dd><dt>投标截止</dt><dd>未披露</dd><dt>预算金额</dt><dd>未披露</dd><dt>采购单位</dt><dd>未披露</dd><dt>地区</dt><dd>河南省/郑州市</dd><dt>公告类型</dt><dd>消防工程 · 招标公告</dd><dt>服务期限</dt><dd>未披露</dd><dt>资格要求</dt><dd>未披露</dd><dt>代理机构</dt><dd>未披露</dd><dt>来源</dt><dd>标800信息网</dd></dl>
+        <a class="src" href="https://www.biao800.cn/detail/20261216-232896070.html" target="_blank" rel="noopener">查看原公告 →</a>
+      </details>
+    </li>    <li class="card u-none" data-track="消防工程" data-unit="0">
+      <details>
+        <summary>
+          <div class="c-head">
+            <span class="idx">17</span>
+            <button class="track" data-trackbtn="消防工程"
+                    title="点徽章：只看该赛道">消防工程</button>
+            
+            <span class="chev">▸</span>
+          </div>
+          <a class="ttl" href="https://www.biao800.cn/detail/20261216-232862459.html" target="_blank" rel="noopener">郑州外国语中牟新区学校(一期)、（二期）（EPC）项目初中教学楼等水电暖及全部消防工程招标</a>
+          <div class="c-meta">
+            <span class="amt none">未披露</span>
+            <span class="sep">·</span>
+            <span class="due">截止 未披露</span>
+            <span class="sep">·</span>
+            <span class="area">河南省/郑州市</span>
+          </div>
+          
+        </summary>
+        <dl class="dl"><dt>公告日</dt><dd>2026-12-16</dd><dt>投标截止</dt><dd>未披露</dd><dt>预算金额</dt><dd>未披露</dd><dt>采购单位</dt><dd>未披露</dd><dt>地区</dt><dd>河南省/郑州市</dd><dt>公告类型</dt><dd>消防工程 · 招标公告</dd><dt>服务期限</dt><dd>未披露</dd><dt>资格要求</dt><dd>未披露</dd><dt>代理机构</dt><dd>未披露</dd><dt>来源</dt><dd>标800信息网</dd></dl>
+        <a class="src" href="https://www.biao800.cn/detail/20261216-232862459.html" target="_blank" rel="noopener">查看原公告 →</a>
+      </details>
+    </li>    <li class="card u-none" data-track="消防维保" data-unit="0">
+      <details>
+        <summary>
+          <div class="c-head">
+            <span class="idx">18</span>
+            <button class="track" data-trackbtn="消防维保"
+                    title="点徽章：只看该赛道">消防维保</button>
+            
+            <span class="chev">▸</span>
+          </div>
+          <a class="ttl" href="https://www.biao800.cn/detail/20261218-233447743.html" target="_blank" rel="noopener">中州集团电梯、消防维保框架协议采购入围项目征集公告</a>
+          <div class="c-meta">
+            <span class="amt none">未披露</span>
+            <span class="sep">·</span>
+            <span class="due">截止 未披露</span>
+            <span class="sep">·</span>
+            <span class="area">河南省</span>
+          </div>
+          
+        </summary>
+        <dl class="dl"><dt>公告日</dt><dd>2026-12-18</dd><dt>投标截止</dt><dd>未披露</dd><dt>预算金额</dt><dd>未披露</dd><dt>采购单位</dt><dd>未披露</dd><dt>地区</dt><dd>河南省</dd><dt>公告类型</dt><dd>消防维保 · 招标公告</dd><dt>服务期限</dt><dd>未披露</dd><dt>资格要求</dt><dd>未披露</dd><dt>代理机构</dt><dd>未披露</dd><dt>来源</dt><dd>标800信息网</dd></dl>
+        <a class="src" href="https://www.biao800.cn/detail/20261218-233447743.html" target="_blank" rel="noopener">查看原公告 →</a>
+      </details>
+    </li>    <li class="card u-none" data-track="消防工程" data-unit="0">
+      <details>
+        <summary>
+          <div class="c-head">
+            <span class="idx">19</span>
+            <button class="track" data-trackbtn="消防工程"
+                    title="点徽章：只看该赛道">消防工程</button>
+            
+            <span class="chev">▸</span>
+          </div>
+          <a class="ttl" href="https://www.biao800.cn/detail/20261216-232860596.html" target="_blank" rel="noopener">平顶山东车站2027年消防设施年度维保项目采购公告采购公告</a>
+          <div class="c-meta">
+            <span class="amt none">未披露</span>
+            <span class="sep">·</span>
+            <span class="due">截止 未披露</span>
+            <span class="sep">·</span>
+            <span class="area">河南省/平顶山市</span>
+          </div>
+          
+        </summary>
+        <dl class="dl"><dt>公告日</dt><dd>2026-12-16</dd><dt>投标截止</dt><dd>未披露</dd><dt>预算金额</dt><dd>未披露</dd><dt>采购单位</dt><dd>未披露</dd><dt>地区</dt><dd>河南省/平顶山市</dd><dt>公告类型</dt><dd>消防工程 · 招标公告</dd><dt>服务期限</dt><dd>未披露</dd><dt>资格要求</dt><dd>未披露</dd><dt>代理机构</dt><dd>未披露</dd><dt>来源</dt><dd>标800信息网</dd></dl>
+        <a class="src" href="https://www.biao800.cn/detail/20261216-232860596.html" target="_blank" rel="noopener">查看原公告 →</a>
+      </details>
+    </li>    <li class="card u-none" data-track="光伏工程" data-unit="0">
+      <details>
+        <summary>
+          <div class="c-head">
+            <span class="idx">20</span>
+            <button class="track" data-trackbtn="光伏工程"
+                    title="点徽章：只看该赛道">光伏工程</button>
+            
+            <span class="chev">▸</span>
+          </div>
+          <a class="ttl" href="https://www.biao800.cn/detail/20261216-232965012.html" target="_blank" rel="noopener">中国五冶兰考富士康源网荷储一体化项目光伏工程成本控制服务三标段</a>
+          <div class="c-meta">
+            <span class="amt none">未披露</span>
+            <span class="sep">·</span>
+            <span class="due">截止 未披露</span>
+            <span class="sep">·</span>
+            <span class="area">河南省/开封市</span>
+          </div>
+          
+        </summary>
+        <dl class="dl"><dt>公告日</dt><dd>2026-12-16</dd><dt>投标截止</dt><dd>未披露</dd><dt>预算金额</dt><dd>未披露</dd><dt>采购单位</dt><dd>未披露</dd><dt>地区</dt><dd>河南省/开封市</dd><dt>公告类型</dt><dd>光伏工程 · 招标公告</dd><dt>服务期限</dt><dd>未披露</dd><dt>资格要求</dt><dd>未披露</dd><dt>代理机构</dt><dd>未披露</dd><dt>来源</dt><dd>标800信息网</dd></dl>
+        <a class="src" href="https://www.biao800.cn/detail/20261216-232965012.html" target="_blank" rel="noopener">查看原公告 →</a>
+      </details>
+    </li>    <li class="card u-none" data-track="光伏工程" data-unit="0">
+      <details>
+        <summary>
+          <div class="c-head">
+            <span class="idx">21</span>
+            <button class="track" data-trackbtn="光伏工程"
+                    title="点徽章：只看该赛道">光伏工程</button>
+            
+            <span class="chev">▸</span>
+          </div>
+          <a class="ttl" href="https://www.biao800.cn/detail/20261216-232964972.html" target="_blank" rel="noopener">中国五冶兰考富士康源网荷储一体化项目光伏工程成本控制服务二标段</a>
+          <div class="c-meta">
+            <span class="amt none">未披露</span>
+            <span class="sep">·</span>
+            <span class="due">截止 未披露</span>
+            <span class="sep">·</span>
+            <span class="area">河南省/开封市</span>
+          </div>
+          
+        </summary>
+        <dl class="dl"><dt>公告日</dt><dd>2026-12-16</dd><dt>投标截止</dt><dd>未披露</dd><dt>预算金额</dt><dd>未披露</dd><dt>采购单位</dt><dd>未披露</dd><dt>地区</dt><dd>河南省/开封市</dd><dt>公告类型</dt><dd>光伏工程 · 招标公告</dd><dt>服务期限</dt><dd>未披露</dd><dt>资格要求</dt><dd>未披露</dd><dt>代理机构</dt><dd>未披露</dd><dt>来源</dt><dd>标800信息网</dd></dl>
+        <a class="src" href="https://www.biao800.cn/detail/20261216-232964972.html" target="_blank" rel="noopener">查看原公告 →</a>
+      </details>
+    </li>    <li class="card u-none" data-track="光伏工程" data-unit="0">
+      <details>
+        <summary>
+          <div class="c-head">
+            <span class="idx">22</span>
+            <button class="track" data-trackbtn="光伏工程"
+                    title="点徽章：只看该赛道">光伏工程</button>
+            
+            <span class="chev">▸</span>
+          </div>
+          <a class="ttl" href="https://www.biao800.cn/detail/20261218-233346096.html" target="_blank" rel="noopener">华能河南分公司渑池清能渑韶光伏电站储能系统升级改造项目询比采购公告</a>
+          <div class="c-meta">
+            <span class="amt none">未披露</span>
+            <span class="sep">·</span>
+            <span class="due">截止 未披露</span>
+            <span class="sep">·</span>
+            <span class="area">河南省/三门峡市</span>
+          </div>
+          
+        </summary>
+        <dl class="dl"><dt>公告日</dt><dd>2026-12-18</dd><dt>投标截止</dt><dd>未披露</dd><dt>预算金额</dt><dd>未披露</dd><dt>采购单位</dt><dd>未披露</dd><dt>地区</dt><dd>河南省/三门峡市</dd><dt>公告类型</dt><dd>光伏工程 · 招标公告</dd><dt>服务期限</dt><dd>未披露</dd><dt>资格要求</dt><dd>未披露</dd><dt>代理机构</dt><dd>未披露</dd><dt>来源</dt><dd>标800信息网</dd></dl>
+        <a class="src" href="https://www.biao800.cn/detail/20261218-233346096.html" target="_blank" rel="noopener">查看原公告 →</a>
+      </details>
+    </li>    <li class="card u-none" data-track="风电工程" data-unit="0">
+      <details>
+        <summary>
+          <div class="c-head">
+            <span class="idx">23</span>
+            <button class="track" data-trackbtn="风电工程"
+                    title="点徽章：只看该赛道">风电工程</button>
+            
+            <span class="chev">▸</span>
+          </div>
+          <a class="ttl" href="https://www.biao800.cn/detail/20261216-233096522.html" target="_blank" rel="noopener">河南公司清洁能源公司所属风电场2026-2028年度风机叶片检查维修及塔筒维护询比采购2次挂网公告</a>
+          <div class="c-meta">
+            <span class="amt none">未披露</span>
+            <span class="sep">·</span>
+            <span class="due">截止 未披露</span>
+            <span class="sep">·</span>
+            <span class="area">河南省/郑州市</span>
+          </div>
+          
+        </summary>
+        <dl class="dl"><dt>公告日</dt><dd>2026-12-16</dd><dt>投标截止</dt><dd>未披露</dd><dt>预算金额</dt><dd>未披露</dd><dt>采购单位</dt><dd>未披露</dd><dt>地区</dt><dd>河南省/郑州市</dd><dt>公告类型</dt><dd>风电工程 · 招标公告</dd><dt>服务期限</dt><dd>未披露</dd><dt>资格要求</dt><dd>未披露</dd><dt>代理机构</dt><dd>未披露</dd><dt>来源</dt><dd>标800信息网</dd></dl>
+        <a class="src" href="https://www.biao800.cn/detail/20261216-233096522.html" target="_blank" rel="noopener">查看原公告 →</a>
+      </details>
+    </li>    <li class="card u-none" data-track="光伏工程" data-unit="0">
+      <details>
+        <summary>
+          <div class="c-head">
+            <span class="idx">24</span>
+            <button class="track" data-trackbtn="光伏工程"
+                    title="点徽章：只看该赛道">光伏工程</button>
+            
+            <span class="chev">▸</span>
+          </div>
+          <a class="ttl" href="https://www.biao800.cn/detail/20261216-233096512.html" target="_blank" rel="noopener">河南公司安阳电力公司大唐河南省安阳监狱光伏项目PC总承包询比采购2次挂网公告</a>
+          <div class="c-meta">
+            <span class="amt none">未披露</span>
+            <span class="sep">·</span>
+            <span class="due">截止 未披露</span>
+            <span class="sep">·</span>
+            <span class="area">河南省/安阳市</span>
+          </div>
+          
+        </summary>
+        <dl class="dl"><dt>公告日</dt><dd>2026-12-16</dd><dt>投标截止</dt><dd>未披露</dd><dt>预算金额</dt><dd>未披露</dd><dt>采购单位</dt><dd>未披露</dd><dt>地区</dt><dd>河南省/安阳市</dd><dt>公告类型</dt><dd>光伏工程 · 招标公告</dd><dt>服务期限</dt><dd>未披露</dd><dt>资格要求</dt><dd>未披露</dd><dt>代理机构</dt><dd>未披露</dd><dt>来源</dt><dd>标800信息网</dd></dl>
+        <a class="src" href="https://www.biao800.cn/detail/20261216-233096512.html" target="_blank" rel="noopener">查看原公告 →</a>
+      </details>
+    </li>    <li class="card u-none" data-track="电力工程" data-unit="0">
+      <details>
+        <summary>
+          <div class="c-head">
+            <span class="idx">25</span>
+            <button class="track" data-trackbtn="电力工程"
+                    title="点徽章：只看该赛道">电力工程</button>
+            
+            <span class="chev">▸</span>
+          </div>
+          <a class="ttl" href="https://www.biao800.cn/detail/20261216-232973223.html" target="_blank" rel="noopener">镇平县大健康职业技术学院10kV配电工程竞争性磋商公告</a>
+          <div class="c-meta">
+            <span class="amt none">未披露</span>
+            <span class="sep">·</span>
+            <span class="due">截止 未披露</span>
+            <span class="sep">·</span>
+            <span class="area">河南省/南阳市</span>
+          </div>
+          
+        </summary>
+        <dl class="dl"><dt>公告日</dt><dd>2026-12-16</dd><dt>投标截止</dt><dd>未披露</dd><dt>预算金额</dt><dd>未披露</dd><dt>采购单位</dt><dd>未披露</dd><dt>地区</dt><dd>河南省/南阳市</dd><dt>公告类型</dt><dd>电力工程 · 招标公告</dd><dt>服务期限</dt><dd>未披露</dd><dt>资格要求</dt><dd>未披露</dd><dt>代理机构</dt><dd>未披露</dd><dt>来源</dt><dd>标800信息网</dd></dl>
+        <a class="src" href="https://www.biao800.cn/detail/20261216-232973223.html" target="_blank" rel="noopener">查看原公告 →</a>
+      </details>
+    </li>    <li class="card u-none" data-track="郑州大学第一附属医院" data-unit="1">
+      <details>
+        <summary>
+          <div class="c-head">
+            <span class="idx">26</span>
+            <button class="track" data-trackbtn="郑州大学第一附属医院"
+                    title="点徽章：只看该赛道">郑州大学第一附属医院</button>
+            <span class="focus-tag">★ 郑大一附院</span>
+            <span class="chev">▸</span>
+          </div>
+          <a class="ttl" href="https://www.biao800.cn/detail/20261218-233438188.html" target="_blank" rel="noopener">郑州大学第一附属医院非强制检定计量器具检测服务公司采购项目磋商公告（ZDYFYCGCZH2026-129）.</a>
+          <div class="c-meta">
+            <span class="amt none">未披露</span>
+            <span class="sep">·</span>
+            <span class="due">截止 未披露</span>
+            <span class="sep">·</span>
+            <span class="area">河南省/郑州市</span>
+          </div>
+          
+        </summary>
+        <dl class="dl"><dt>公告日</dt><dd>2026-12-18</dd><dt>投标截止</dt><dd>未披露</dd><dt>预算金额</dt><dd>未披露</dd><dt>采购单位</dt><dd>未披露</dd><dt>地区</dt><dd>河南省/郑州市</dd><dt>公告类型</dt><dd>郑州大学第一附属医院 · 招标公告</dd><dt>服务期限</dt><dd>未披露</dd><dt>资格要求</dt><dd>未披露</dd><dt>代理机构</dt><dd>未披露</dd><dt>来源</dt><dd>标800信息网</dd></dl>
+        <a class="src" href="https://www.biao800.cn/detail/20261218-233438188.html" target="_blank" rel="noopener">查看原公告 →</a>
+      </details>
+    </li>    <li class="card u-none" data-track="郑州大学第一附属医院" data-unit="1">
+      <details>
+        <summary>
+          <div class="c-head">
+            <span class="idx">27</span>
+            <button class="track" data-trackbtn="郑州大学第一附属医院"
+                    title="点徽章：只看该赛道">郑州大学第一附属医院</button>
+            <span class="focus-tag">★ 郑大一附院</span>
+            <span class="chev">▸</span>
+          </div>
+          <a class="ttl" href="https://www.biao800.cn/detail/20261218-233438181.html" target="_blank" rel="noopener">郑州大学第一附属医院二氧化碳手术激光系统等采购项目包1二次-公开招标公告.</a>
+          <div class="c-meta">
+            <span class="amt none">未披露</span>
+            <span class="sep">·</span>
+            <span class="due">截止 未披露</span>
+            <span class="sep">·</span>
+            <span class="area">河南省/郑州市</span>
+          </div>
+          
+        </summary>
+        <dl class="dl"><dt>公告日</dt><dd>2026-12-18</dd><dt>投标截止</dt><dd>未披露</dd><dt>预算金额</dt><dd>未披露</dd><dt>采购单位</dt><dd>未披露</dd><dt>地区</dt><dd>河南省/郑州市</dd><dt>公告类型</dt><dd>郑州大学第一附属医院 · 招标公告</dd><dt>服务期限</dt><dd>未披露</dd><dt>资格要求</dt><dd>未披露</dd><dt>代理机构</dt><dd>未披露</dd><dt>来源</dt><dd>标800信息网</dd></dl>
+        <a class="src" href="https://www.biao800.cn/detail/20261218-233438181.html" target="_blank" rel="noopener">查看原公告 →</a>
+      </details>
+    </li>    <li class="card u-none" data-track="郑州大学第一附属医院" data-unit="1">
+      <details>
+        <summary>
+          <div class="c-head">
+            <span class="idx">28</span>
+            <button class="track" data-trackbtn="郑州大学第一附属医院"
+                    title="点徽章：只看该赛道">郑州大学第一附属医院</button>
+            <span class="focus-tag">★ 郑大一附院</span>
+            <span class="chev">▸</span>
+          </div>
+          <a class="ttl" href="https://www.biao800.cn/detail/20261218-233315832.html" target="_blank" rel="noopener">郑州大学第一附属医院医疗废物处置服务调研公告.</a>
+          <div class="c-meta">
+            <span class="amt none">未披露</span>
+            <span class="sep">·</span>
+            <span class="due">截止 未披露</span>
+            <span class="sep">·</span>
+            <span class="area">河南省/郑州市</span>
+          </div>
+          
+        </summary>
+        <dl class="dl"><dt>公告日</dt><dd>2026-12-18</dd><dt>投标截止</dt><dd>未披露</dd><dt>预算金额</dt><dd>未披露</dd><dt>采购单位</dt><dd>未披露</dd><dt>地区</dt><dd>河南省/郑州市</dd><dt>公告类型</dt><dd>郑州大学第一附属医院 · 招标公告</dd><dt>服务期限</dt><dd>未披露</dd><dt>资格要求</dt><dd>未披露</dd><dt>代理机构</dt><dd>未披露</dd><dt>来源</dt><dd>标800信息网</dd></dl>
+        <a class="src" href="https://www.biao800.cn/detail/20261218-233315832.html" target="_blank" rel="noopener">查看原公告 →</a>
+      </details>
+    </li>    <li class="card u-none" data-track="郑州大学第一附属医院" data-unit="1">
+      <details>
+        <summary>
+          <div class="c-head">
+            <span class="idx">29</span>
+            <button class="track" data-trackbtn="郑州大学第一附属医院"
+                    title="点徽章：只看该赛道">郑州大学第一附属医院</button>
+            <span class="focus-tag">★ 郑大一附院</span>
+            <span class="chev">▸</span>
+          </div>
+          <a class="ttl" href="https://www.biao800.cn/detail/20261216-232954447.html" target="_blank" rel="noopener">郑州大学第一附属医院国家紧急医学救援基地项目集成卫生间采购项目招标公告</a>
+          <div class="c-meta">
+            <span class="amt none">未披露</span>
+            <span class="sep">·</span>
+            <span class="due">截止 未披露</span>
+            <span class="sep">·</span>
+            <span class="area">河南省/郑州市</span>
+          </div>
+          
+        </summary>
+        <dl class="dl"><dt>公告日</dt><dd>2026-12-16</dd><dt>投标截止</dt><dd>未披露</dd><dt>预算金额</dt><dd>未披露</dd><dt>采购单位</dt><dd>未披露</dd><dt>地区</dt><dd>河南省/郑州市</dd><dt>公告类型</dt><dd>郑州大学第一附属医院 · 招标公告</dd><dt>服务期限</dt><dd>未披露</dd><dt>资格要求</dt><dd>未披露</dd><dt>代理机构</dt><dd>未披露</dd><dt>来源</dt><dd>标800信息网</dd></dl>
+        <a class="src" href="https://www.biao800.cn/detail/20261216-232954447.html" target="_blank" rel="noopener">查看原公告 →</a>
+      </details>
+    </li>    <li class="card u-none" data-track="消防工程" data-unit="0">
+      <details>
+        <summary>
+          <div class="c-head">
+            <span class="idx">30</span>
+            <button class="track" data-trackbtn="消防工程"
+                    title="点徽章：只看该赛道">消防工程</button>
+            
+            <span class="chev">▸</span>
+          </div>
+          <a class="ttl" href="https://www.biao800.cn/detail/20261216-232967339.html" target="_blank" rel="noopener">商丘市第一人民医院区域医疗中心建设项目主体及安装工程消防工程劳务分包</a>
+          <div class="c-meta">
+            <span class="amt none">未披露</span>
+            <span class="sep">·</span>
+            <span class="due">截止 未披露</span>
+            <span class="sep">·</span>
+            <span class="area">河南省/商丘市</span>
+          </div>
+          
+        </summary>
+        <dl class="dl"><dt>公告日</dt><dd>2026-12-16</dd><dt>投标截止</dt><dd>未披露</dd><dt>预算金额</dt><dd>未披露</dd><dt>采购单位</dt><dd>未披露</dd><dt>地区</dt><dd>河南省/商丘市</dd><dt>公告类型</dt><dd>消防工程 · 招标公告</dd><dt>服务期限</dt><dd>未披露</dd><dt>资格要求</dt><dd>未披露</dd><dt>代理机构</dt><dd>未披露</dd><dt>来源</dt><dd>标800信息网</dd></dl>
+        <a class="src" href="https://www.biao800.cn/detail/20261216-232967339.html" target="_blank" rel="noopener">查看原公告 →</a>
+      </details>
+    </li>
+    </ul>
+  </section>
+
+  
+  <section id="sec-sn">
+    <h2 class="sec sn"><span class="sec-h">🏗 六张网 · 国家战略专项</span>
+      <span class="sec-n">13 条（均为河南项目）</span></h2>
+    <ul class="list" id="list-sn">
+          <li class="card u-calm" data-track="六张网·城市地下管网" data-unit="0" data-sn="1" data-net="城市地下管网">
+      <details>
+        <summary>
+          <div class="c-head">
+            <span class="idx">1</span>
+            <button class="track sn" data-trackbtn="sn:城市地下管网"
+                    title="点徽章：只看该赛道">城市地下管网</button>
+            
+            <span class="chev">▸</span>
+          </div>
+          <a class="ttl" href="https://www.ggzy.gov.cn/information/deal/html/a/410000/0101/20261218/004133776e9be1c84145ad3a41f4d13e38d2.html" target="_blank" rel="noopener">义马市人民路雨水管网及泄洪沟等排水防涝设施提质改造工程（天山路至泰山路段）-招标公告</a>
+          <div class="c-meta">
+            <span class="amt">1890.47万元</span>
+            <span class="sep">·</span>
+            <span class="due">截止 2027-01-12</span>
+            <span class="sep">·</span>
+            <span class="area">河南省</span>
+          </div>
+          
+        </summary>
+        <dl class="dl"><dt>所属网络</dt><dd>城市地下管网</dd><dt>地域档</dt><dd>河南</dd><dt>公告日</dt><dd>2026-12-18</dd><dt>投标截止</dt><dd>2027-01-12</dd><dt>预算金额</dt><dd>1890.47万元</dd><dt>采购单位</dt><dd>未披露</dd><dt>地区</dt><dd>河南省</dd><dt>服务期限</dt><dd>180天。&amp;ensp;&amp;ensp;&amp;ensp;&amp;ensp</dd><dt>资格要求</dt><dd>未披露</dd><dt>代理机构</dt><dd>民曜工程咨询有限公司</dd><dt>来源</dt><dd>全国公共资源交易平台（六张网专项·河南）</dd><dt>公告类型</dt><dd>招标/资审公告</dd></dl>
+        <a class="src" href="https://www.ggzy.gov.cn/information/deal/html/a/410000/0101/20261218/004133776e9be1c84145ad3a41f4d13e38d2.html" target="_blank" rel="noopener">查看原公告 →</a>
+      </details>
+    </li>    <li class="card u-calm" data-track="六张网·城市地下管网" data-unit="0" data-sn="1" data-net="城市地下管网">
+      <details>
+        <summary>
+          <div class="c-head">
+            <span class="idx">2</span>
+            <button class="track sn" data-trackbtn="sn:城市地下管网"
+                    title="点徽章：只看该赛道">城市地下管网</button>
+            
+            <span class="chev">▸</span>
+          </div>
+          <a class="ttl" href="https://www.ggzy.gov.cn/information/deal/html/a/410000/0101/20261218/00419027c4e4e3a145b19c43971a41692b1a.html" target="_blank" rel="noopener">XCGC-FS2026050号许昌市东城区水利局“许昌市东城区雨水管网更新改造提升工程（二期）二标段”施工招标公告</a>
+          <div class="c-meta">
+            <span class="amt none">未披露</span>
+            <span class="sep">·</span>
+            <span class="due">截止 2027-01-11</span>
+            <span class="sep">·</span>
+            <span class="area">河南省/许昌市</span>
+          </div>
+          
+        </summary>
+        <dl class="dl"><dt>所属网络</dt><dd>城市地下管网</dd><dt>地域档</dt><dd>河南</dd><dt>公告日</dt><dd>2026-12-18</dd><dt>投标截止</dt><dd>2027-01-11</dd><dt>预算金额</dt><dd>未披露</dd><dt>采购单位</dt><dd>未披露</dd><dt>地区</dt><dd>河南省/许昌市</dd><dt>服务期限</dt><dd>120日历天</dd><dt>资格要求</dt><dd>未披露</dd><dt>代理机构</dt><dd>河南瑞珂工程管理有限公司</dd><dt>来源</dt><dd>全国公共资源交易平台（六张网专项·河南）</dd><dt>公告类型</dt><dd>招标/资审公告</dd></dl>
+        <a class="src" href="https://www.ggzy.gov.cn/information/deal/html/a/410000/0101/20261218/00419027c4e4e3a145b19c43971a41692b1a.html" target="_blank" rel="noopener">查看原公告 →</a>
+      </details>
+    </li>    <li class="card u-calm" data-track="六张网·城市地下管网" data-unit="0" data-sn="1" data-net="城市地下管网">
+      <details>
+        <summary>
+          <div class="c-head">
+            <span class="idx">3</span>
+            <button class="track sn" data-trackbtn="sn:城市地下管网"
+                    title="点徽章：只看该赛道">城市地下管网</button>
+            
+            <span class="chev">▸</span>
+          </div>
+          <a class="ttl" href="https://www.ggzy.gov.cn/information/deal/html/a/410000/0101/20261218/00419b5f34ecea384f3c81245ff017ca2009.html" target="_blank" rel="noopener">XCGC-FS2026051号许昌建投交通发展有限公司“许昌市中心城区雨污水管网功能提升项目（一期）”工程总承包（EPC）招标公告</a>
+          <div class="c-meta">
+            <span class="amt none">未披露</span>
+            <span class="sep">·</span>
+            <span class="due">截止 2027-01-12</span>
+            <span class="sep">·</span>
+            <span class="area">河南省/许昌市</span>
+          </div>
+          
+        </summary>
+        <dl class="dl"><dt>所属网络</dt><dd>城市地下管网</dd><dt>地域档</dt><dd>河南</dd><dt>公告日</dt><dd>2026-12-18</dd><dt>投标截止</dt><dd>2027-01-12</dd><dt>预算金额</dt><dd>未披露</dd><dt>采购单位</dt><dd>未披露</dd><dt>地区</dt><dd>河南省/许昌市</dd><dt>服务期限</dt><dd>140日历天（含设计周期）</dd><dt>资格要求</dt><dd>未披露</dd><dt>代理机构</dt><dd>河南瑞珂工程管理有限公司</dd><dt>来源</dt><dd>全国公共资源交易平台（六张网专项·河南）</dd><dt>公告类型</dt><dd>招标/资审公告</dd></dl>
+        <a class="src" href="https://www.ggzy.gov.cn/information/deal/html/a/410000/0101/20261218/00419b5f34ecea384f3c81245ff017ca2009.html" target="_blank" rel="noopener">查看原公告 →</a>
+      </details>
+    </li>    <li class="card u-none" data-track="六张网·水网" data-unit="0" data-sn="1" data-net="水网">
+      <details>
+        <summary>
+          <div class="c-head">
+            <span class="idx">4</span>
+            <button class="track sn" data-trackbtn="sn:水网"
+                    title="点徽章：只看该赛道">水网</button>
+            
+            <span class="chev">▸</span>
+          </div>
+          <a class="ttl" href="https://www.ggzy.gov.cn/information/deal/html/a/410000/0101/20261218/00411dd07897fbca41098864b31228a2f7a7.html" target="_blank" rel="noopener">光山县临仙河凉亭乡、砖桥镇和斛山乡段河道治理工程勘察设计项目招标公告</a>
+          <div class="c-meta">
+            <span class="amt none">未披露</span>
+            <span class="sep">·</span>
+            <span class="due">截止 未披露</span>
+            <span class="sep">·</span>
+            <span class="area">河南省</span>
+          </div>
+          
+        </summary>
+        <dl class="dl"><dt>所属网络</dt><dd>水网</dd><dt>地域档</dt><dd>河南</dd><dt>公告日</dt><dd>2026-12-18</dd><dt>投标截止</dt><dd>未披露</dd><dt>预算金额</dt><dd>未披露</dd><dt>采购单位</dt><dd>未披露</dd><dt>地区</dt><dd>河南省</dd><dt>服务期限</dt><dd>未披露</dd><dt>资格要求</dt><dd>未披露</dd><dt>代理机构</dt><dd>河南荣达工程咨询有限公司</dd><dt>来源</dt><dd>全国公共资源交易平台（六张网专项·河南）</dd><dt>公告类型</dt><dd>招标/资审公告</dd></dl>
+        <a class="src" href="https://www.ggzy.gov.cn/information/deal/html/a/410000/0101/20261218/00411dd07897fbca41098864b31228a2f7a7.html" target="_blank" rel="noopener">查看原公告 →</a>
+      </details>
+    </li>    <li class="card u-none" data-track="六张网·城市地下管网" data-unit="0" data-sn="1" data-net="城市地下管网">
+      <details>
+        <summary>
+          <div class="c-head">
+            <span class="idx">5</span>
+            <button class="track sn" data-trackbtn="sn:城市地下管网"
+                    title="点徽章：只看该赛道">城市地下管网</button>
+            
+            <span class="chev">▸</span>
+          </div>
+          <a class="ttl" href="https://hnsggzyjy.henan.gov.cn/jyxx/002002/002002001/20261218/ff23aa79-ebff-46bb-8816-6b3e64aa0547.html" target="_blank" rel="noopener">GZCG-G2026010号许昌建投交通发展有限公司“许昌市中心城区雨污水管网功能提升项目（一期）监理”-公开招标公告</a>
+          <div class="c-meta">
+            <span class="amt none">未披露</span>
+            <span class="sep">·</span>
+            <span class="due">截止 未披露</span>
+            <span class="sep">·</span>
+            <span class="area">河南省/许昌市</span>
+          </div>
+          
+        </summary>
+        <dl class="dl"><dt>所属网络</dt><dd>城市地下管网</dd><dt>地域档</dt><dd>河南</dd><dt>公告日</dt><dd>2026-12-18</dd><dt>投标截止</dt><dd>未披露</dd><dt>预算金额</dt><dd>未披露</dd><dt>采购单位</dt><dd>未披露</dd><dt>地区</dt><dd>河南省/许昌市</dd><dt>服务期限</dt><dd>未披露</dd><dt>资格要求</dt><dd>未披露</dd><dt>代理机构</dt><dd>未披露</dd><dt>来源</dt><dd>河南省公共资源交易中心（六张网专项）</dd><dt>公告类型</dt><dd>采购公告</dd></dl>
+        <a class="src" href="https://hnsggzyjy.henan.gov.cn/jyxx/002002/002002001/20261218/ff23aa79-ebff-46bb-8816-6b3e64aa0547.html" target="_blank" rel="noopener">查看原公告 →</a>
+      </details>
+    </li>    <li class="card u-none" data-track="六张网·新型电网" data-unit="0" data-sn="1" data-net="新型电网">
+      <details>
+        <summary>
+          <div class="c-head">
+            <span class="idx">6</span>
+            <button class="track sn" data-trackbtn="sn:新型电网"
+                    title="点徽章：只看该赛道">新型电网</button>
+            
+            <span class="chev">▸</span>
+          </div>
+          <a class="ttl" href="https://www.qianlima.com/bid-658956707.html" target="_blank" rel="noopener">储能技术公司中原储气库公司文23储气库2027年注采系统运维技术服务项目</a>
+          <div class="c-meta">
+            <span class="amt none">未披露</span>
+            <span class="sep">·</span>
+            <span class="due">截止 未披露</span>
+            <span class="sep">·</span>
+            <span class="area">河南省</span>
+          </div>
+          
+        </summary>
+        <dl class="dl"><dt>所属网络</dt><dd>新型电网</dd><dt>地域档</dt><dd>河南</dd><dt>公告日</dt><dd>2026-12-19</dd><dt>投标截止</dt><dd>未披露</dd><dt>预算金额</dt><dd>未披露</dd><dt>采购单位</dt><dd>未披露</dd><dt>地区</dt><dd>河南省</dd><dt>服务期限</dt><dd>未披露</dd><dt>资格要求</dt><dd>未披露</dd><dt>代理机构</dt><dd>未披露</dd><dt>来源</dt><dd>千里马招标网·河南招标网</dd><dt>公告类型</dt><dd>招标公告</dd></dl>
+        <a class="src" href="https://www.qianlima.com/bid-658956707.html" target="_blank" rel="noopener">查看原公告 →</a>
+      </details>
+    </li>    <li class="card u-none" data-track="六张网·水网" data-unit="0" data-sn="1" data-net="水网">
+      <details>
+        <summary>
+          <div class="c-head">
+            <span class="idx">7</span>
+            <button class="track sn" data-trackbtn="sn:水网"
+                    title="点徽章：只看该赛道">水网</button>
+            
+            <span class="chev">▸</span>
+          </div>
+          <a class="ttl" href="https://www.qianlima.com/bid-658953552.html" target="_blank" rel="noopener">河南省水利第二工程局集团有限公司驻马店市薄山水库除险加固工程（一期）二标段零星用工劳务询比公告-招标公告</a>
+          <div class="c-meta">
+            <span class="amt none">未披露</span>
+            <span class="sep">·</span>
+            <span class="due">截止 未披露</span>
+            <span class="sep">·</span>
+            <span class="area">河南省/驻马店市</span>
+          </div>
+          
+        </summary>
+        <dl class="dl"><dt>所属网络</dt><dd>水网</dd><dt>地域档</dt><dd>河南</dd><dt>公告日</dt><dd>2026-12-18</dd><dt>投标截止</dt><dd>未披露</dd><dt>预算金额</dt><dd>未披露</dd><dt>采购单位</dt><dd>未披露</dd><dt>地区</dt><dd>河南省/驻马店市</dd><dt>服务期限</dt><dd>未披露</dd><dt>资格要求</dt><dd>未披露</dd><dt>代理机构</dt><dd>未披露</dd><dt>来源</dt><dd>千里马招标网·河南招标网</dd><dt>公告类型</dt><dd>招标公告</dd></dl>
+        <a class="src" href="https://www.qianlima.com/bid-658953552.html" target="_blank" rel="noopener">查看原公告 →</a>
+      </details>
+    </li>    <li class="card u-none" data-track="六张网·物流网" data-unit="0" data-sn="1" data-net="物流网">
+      <details>
+        <summary>
+          <div class="c-head">
+            <span class="idx">8</span>
+            <button class="track sn" data-trackbtn="sn:物流网"
+                    title="点徽章：只看该赛道">物流网</button>
+            
+            <span class="chev">▸</span>
+          </div>
+          <a class="ttl" href="https://www.biao800.cn/detail/20261218-233404242.html" target="_blank" rel="noopener">新野县农产品物流中心建设项目（EPC总承包及监理）招标公告</a>
+          <div class="c-meta">
+            <span class="amt none">未披露</span>
+            <span class="sep">·</span>
+            <span class="due">截止 未披露</span>
+            <span class="sep">·</span>
+            <span class="area">河南省/南阳市</span>
+          </div>
+          
+        </summary>
+        <dl class="dl"><dt>所属网络</dt><dd>物流网</dd><dt>地域档</dt><dd>河南</dd><dt>公告日</dt><dd>2026-12-18</dd><dt>投标截止</dt><dd>未披露</dd><dt>预算金额</dt><dd>未披露</dd><dt>采购单位</dt><dd>未披露</dd><dt>地区</dt><dd>河南省/南阳市</dd><dt>服务期限</dt><dd>未披露</dd><dt>资格要求</dt><dd>未披露</dd><dt>代理机构</dt><dd>未披露</dd><dt>来源</dt><dd>标800信息网</dd><dt>公告类型</dt><dd>招标公告</dd></dl>
+        <a class="src" href="https://www.biao800.cn/detail/20261218-233404242.html" target="_blank" rel="noopener">查看原公告 →</a>
+      </details>
+    </li>    <li class="card u-none" data-track="六张网·物流网" data-unit="0" data-sn="1" data-net="物流网">
+      <details>
+        <summary>
+          <div class="c-head">
+            <span class="idx">9</span>
+            <button class="track sn" data-trackbtn="sn:物流网"
+                    title="点徽章：只看该赛道">物流网</button>
+            
+            <span class="chev">▸</span>
+          </div>
+          <a class="ttl" href="https://www.biao800.cn/detail/20261215-232837881.html" target="_blank" rel="noopener">2026年+洛阳市新安县+洛阳市惠农土地整理开发有限公司+新安县农副产品冷链物流园项目施工招标公告</a>
+          <div class="c-meta">
+            <span class="amt none">未披露</span>
+            <span class="sep">·</span>
+            <span class="due">截止 未披露</span>
+            <span class="sep">·</span>
+            <span class="area">河南省/洛阳市</span>
+          </div>
+          
+        </summary>
+        <dl class="dl"><dt>所属网络</dt><dd>物流网</dd><dt>地域档</dt><dd>河南</dd><dt>公告日</dt><dd>2026-12-15</dd><dt>投标截止</dt><dd>未披露</dd><dt>预算金额</dt><dd>未披露</dd><dt>采购单位</dt><dd>未披露</dd><dt>地区</dt><dd>河南省/洛阳市</dd><dt>服务期限</dt><dd>未披露</dd><dt>资格要求</dt><dd>未披露</dd><dt>代理机构</dt><dd>未披露</dd><dt>来源</dt><dd>标800信息网</dd><dt>公告类型</dt><dd>招标公告</dd></dl>
+        <a class="src" href="https://www.biao800.cn/detail/20261215-232837881.html" target="_blank" rel="noopener">查看原公告 →</a>
+      </details>
+    </li>    <li class="card u-none" data-track="六张网·物流网" data-unit="0" data-sn="1" data-net="物流网">
+      <details>
+        <summary>
+          <div class="c-head">
+            <span class="idx">10</span>
+            <button class="track sn" data-trackbtn="sn:物流网"
+                    title="点徽章：只看该赛道">物流网</button>
+            
+            <span class="chev">▸</span>
+          </div>
+          <a class="ttl" href="https://www.biao800.cn/detail/20261218-233421728.html" target="_blank" rel="noopener">[直接采购/简易公开询比]郑州冷链产业园分布式光伏项目监理服务邀请函</a>
+          <div class="c-meta">
+            <span class="amt none">未披露</span>
+            <span class="sep">·</span>
+            <span class="due">截止 未披露</span>
+            <span class="sep">·</span>
+            <span class="area">河南省/郑州市</span>
+          </div>
+          
+        </summary>
+        <dl class="dl"><dt>所属网络</dt><dd>物流网</dd><dt>地域档</dt><dd>河南</dd><dt>公告日</dt><dd>2026-12-18</dd><dt>投标截止</dt><dd>未披露</dd><dt>预算金额</dt><dd>未披露</dd><dt>采购单位</dt><dd>未披露</dd><dt>地区</dt><dd>河南省/郑州市</dd><dt>服务期限</dt><dd>未披露</dd><dt>资格要求</dt><dd>未披露</dd><dt>代理机构</dt><dd>未披露</dd><dt>来源</dt><dd>标800信息网</dd><dt>公告类型</dt><dd>招标公告</dd></dl>
+        <a class="src" href="https://www.biao800.cn/detail/20261218-233421728.html" target="_blank" rel="noopener">查看原公告 →</a>
+      </details>
+    </li>    <li class="card u-none" data-track="六张网·水网" data-unit="0" data-sn="1" data-net="水网">
+      <details>
+        <summary>
+          <div class="c-head">
+            <span class="idx">11</span>
+            <button class="track sn" data-trackbtn="sn:水网"
+                    title="点徽章：只看该赛道">水网</button>
+            
+            <span class="chev">▸</span>
+          </div>
+          <a class="ttl" href="https://www.biao800.cn/detail/20261218-233353913.html" target="_blank" rel="noopener">鹤壁恒源矿业集团有限公司田沟大线外供水泵站供电工程谈判采购公告</a>
+          <div class="c-meta">
+            <span class="amt none">未披露</span>
+            <span class="sep">·</span>
+            <span class="due">截止 未披露</span>
+            <span class="sep">·</span>
+            <span class="area">河南省/鹤壁市</span>
+          </div>
+          
+        </summary>
+        <dl class="dl"><dt>所属网络</dt><dd>水网</dd><dt>地域档</dt><dd>河南</dd><dt>公告日</dt><dd>2026-12-18</dd><dt>投标截止</dt><dd>未披露</dd><dt>预算金额</dt><dd>未披露</dd><dt>采购单位</dt><dd>未披露</dd><dt>地区</dt><dd>河南省/鹤壁市</dd><dt>服务期限</dt><dd>未披露</dd><dt>资格要求</dt><dd>未披露</dd><dt>代理机构</dt><dd>未披露</dd><dt>来源</dt><dd>标800信息网</dd><dt>公告类型</dt><dd>招标公告</dd></dl>
+        <a class="src" href="https://www.biao800.cn/detail/20261218-233353913.html" target="_blank" rel="noopener">查看原公告 →</a>
+      </details>
+    </li>    <li class="card u-none" data-track="六张网·物流网" data-unit="0" data-sn="1" data-net="物流网">
+      <details>
+        <summary>
+          <div class="c-head">
+            <span class="idx">12</span>
+            <button class="track sn" data-trackbtn="sn:物流网"
+                    title="点徽章：只看该赛道">物流网</button>
+            
+            <span class="chev">▸</span>
+          </div>
+          <a class="ttl" href="https://www.biao800.cn/detail/20261216-233000803.html" target="_blank" rel="noopener">中国铁路郑州局集团有限公司“郑州铁路物流中心开封物流营业部生产房整治”施工总价承包发包公告</a>
+          <div class="c-meta">
+            <span class="amt none">未披露</span>
+            <span class="sep">·</span>
+            <span class="due">截止 未披露</span>
+            <span class="sep">·</span>
+            <span class="area">河南省/开封市</span>
+          </div>
+          
+        </summary>
+        <dl class="dl"><dt>所属网络</dt><dd>物流网</dd><dt>地域档</dt><dd>河南</dd><dt>公告日</dt><dd>2026-12-16</dd><dt>投标截止</dt><dd>未披露</dd><dt>预算金额</dt><dd>未披露</dd><dt>采购单位</dt><dd>未披露</dd><dt>地区</dt><dd>河南省/开封市</dd><dt>服务期限</dt><dd>未披露</dd><dt>资格要求</dt><dd>未披露</dd><dt>代理机构</dt><dd>未披露</dd><dt>来源</dt><dd>标800信息网</dd><dt>公告类型</dt><dd>招标公告</dd></dl>
+        <a class="src" href="https://www.biao800.cn/detail/20261216-233000803.html" target="_blank" rel="noopener">查看原公告 →</a>
+      </details>
+    </li>    <li class="card u-none" data-track="六张网·城市地下管网" data-unit="0" data-sn="1" data-net="城市地下管网">
+      <details>
+        <summary>
+          <div class="c-head">
+            <span class="idx">13</span>
+            <button class="track sn" data-trackbtn="sn:城市地下管网"
+                    title="点徽章：只看该赛道">城市地下管网</button>
+            
+            <span class="chev">▸</span>
+          </div>
+          <a class="ttl" href="https://www.qianlima.com/bid-658945718.html" target="_blank" rel="noopener">XCAX—CG2026007河南创赢建筑工程有限公司许昌精细化工园区配套基础设施项目—道路、管网、综合管廊及停车场劳务专业分包招标项目-公开招标公告</a>
+          <div class="c-meta">
+            <span class="amt none">未披露</span>
+            <span class="sep">·</span>
+            <span class="due">截止 未披露</span>
+            <span class="sep">·</span>
+            <span class="area">河南省/许昌市</span>
+          </div>
+          
+        </summary>
+        <dl class="dl"><dt>所属网络</dt><dd>城市地下管网</dd><dt>地域档</dt><dd>河南</dd><dt>公告日</dt><dd>2026-12-18</dd><dt>投标截止</dt><dd>未披露</dd><dt>预算金额</dt><dd>未披露</dd><dt>采购单位</dt><dd>未披露</dd><dt>地区</dt><dd>河南省/许昌市</dd><dt>服务期限</dt><dd>未披露</dd><dt>资格要求</dt><dd>未披露</dd><dt>代理机构</dt><dd>未披露</dd><dt>来源</dt><dd>千里马招标网·河南招标网</dd><dt>公告类型</dt><dd>招标公告</dd></dl>
+        <a class="src" href="https://www.qianlima.com/bid-658945718.html" target="_blank" rel="noopener">查看原公告 →</a>
+      </details>
+    </li>
+    </ul>
+  </section>
+
+  <div class="foot">
+    数据来源：中国政府采购网 · 全国公共资源交易平台 · 河南省公共资源交易中心 · 千里马招标网（河南招标网）· 标800信息网<br>
+    「六张网」= 水网 · 新型电网 · 算力网 · 新一代通信网 · 城市地下管网 · 物流网（国家战略专项）。<br>
+    字段「未披露」表示原平台未公开，非抓取遗漏。投标截止以原公告为准，点击标题直达原文。
+  </div>
+</div>
+
+<script>
+(function(){
+  var chips = document.querySelectorAll('.chip');
+  var list = document.getElementById('list');
+  var listSn = document.getElementById('list-sn');
+  // ⚠️ 选择器必须与上方卡片 class 同步：2026-11-10 从 'card' 改成 'item' 时
+  //    JS 没跟、点芯片毫无反应；2026-11-11 卡片版式改回 '.card'，此处同步。
+  // ⚠️ 2026-12-14 六张网板块：第二个 <ul id="list-sn"> 里也是 .card，
+  //    所以这里必须用 document 级查询，不能再用 list.querySelectorAll。
+  var cards = document.querySelectorAll('.card');
+  if (!cards.length) { console.warn('[筛选] 未找到条目，检查 .card 选择器'); }
+  var secMain = document.getElementById('sec-main');
+  var secSn = document.getElementById('sec-sn');
+  // 同步筛选芯片的高亮状态（点卡片上的赛道徽章时也要亮对应芯片）
+  function setChipOn(f) {
+    chips.forEach(function(x) {
+      x.classList.toggle('on', x.dataset.f === f);
+    });
+  }
+  // 卡片交互（2026-11-11 用户定的交互，顶部引导条有说明）：
+  //   点标题 = 新窗口打开原公告（不折叠卡片）
+  //   点赛道徽章 = 只看该赛道（等同点对应芯片）
+  //   点卡片其他区域 = 展开/收起详情
+  function bindList(el) {
+    if (!el) return;
+    el.addEventListener('click', function(e) {
+      var tb = e.target.closest('button.track');
+      if (tb && tb.dataset.trackbtn !== undefined) {
+        e.preventDefault(); e.stopPropagation();   // 别触发卡片折叠
+        var f = tb.dataset.trackbtn;
+        setChipOn(f);
+        applyFilter(f);
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+        return;
+      }
+      var a = e.target.closest('a.ttl');
+      if (!a) return;
+      e.preventDefault();               // 阻止导航的同时也阻止 details 折叠
+      window.open(a.href, '_blank', 'noopener');
+    });
+  }
+  bindList(list);
+  bindList(listSn);
+  // 交互引导条：首次可见，"知道了"后本机记住不再出现
+  var guide = document.getElementById('guide');
+  try {
+    if (localStorage.getItem('gc-guide-off') === '1') guide.classList.add('hide');
+  } catch (err) {}
+  document.getElementById('guide-close').addEventListener('click', function() {
+    guide.classList.add('hide');
+    try { localStorage.setItem('gc-guide-off', '1'); } catch (err) {}
+  });
+  // 单卡匹配规则：f 形如 all / hot / unit / <赛道> / sn / sn:<网名>
+  function matchCard(card, f) {
+    var isSn = card.dataset.sn === '1';
+    if (f === 'all') return true;
+    if (f === 'hot') return card.classList.contains('u-hot');
+    if (f === 'unit') return !isSn && card.dataset.unit === '1';
+    if (f === 'sn') return isSn;
+    if (f.indexOf('sn:') === 0) return isSn && card.dataset.net === f.slice(3);
+    return !isSn && card.dataset.track === f;
+  }
+  function applyFilter(f){
+    var shown = 0, shownMain = 0, shownSn = 0;
+    cards.forEach(function(card){
+      var show = matchCard(card, f);
+      card.classList.toggle('hide', !show);
+      if (show) shown++;
+      if (show && card.dataset.sn === '1') shownSn++; else if (show) shownMain++;
+    });
+    // 整个板块没有命中时连标题一起收起来（不留空标题）
+    if (secMain) secMain.classList.toggle('hide', shownMain === 0);
+    if (secSn) secSn.classList.toggle('hide', shownSn === 0);
+    var counter = document.getElementById('filter-count');
+    if (counter) counter.textContent = shown;
+    return shown;
+  }
+  chips.forEach(function(c){
+    c.addEventListener('click', function(){
+      chips.forEach(function(x){ x.classList.remove('on'); });
+      c.classList.add('on');
+      applyFilter(c.dataset.f);
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+  });
+  // 暴露给控制台/自动化测试
+  window.__applyFilter = applyFilter;
+  window.__itemCount = cards.length;
+})();
+</script>
+</body></html>
